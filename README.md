@@ -82,17 +82,3 @@ calcularCosteDia(minutosDia, primerDia):
 8. **SOLID**: dominio desacoplado de la UI; el controlador depende de `ICalculadoraCoste`,
    `IEntrada` e `ISalida` (inyectables, por lo que todo se puede probar sin teclado);
    la `Tarifa` es configurable sin tocar el algoritmo.
-
-## Ejemplos verificados
-
-| Entrada | Salida | Coste |
-|---|---|---|
-| 24/11/2026 10:00 | 24/11/2026 10:00 | 0,00 € |
-| 24/11/2026 10:00 | 24/11/2026 10:30 | 0,00 € |
-| 24/11/2026 10:00 | 24/11/2026 10:31 | 0,05 € |
-| 24/11/2026 10:00 | 24/11/2026 11:00 | 1,50 € |
-| 24/11/2026 10:00 | 24/11/2026 17:10 | 20,00 € |
-| 24/11/2026 10:00 | 24/11/2026 23:00 | 20,00 € |
-| 24/11/2026 10:00 | 26/11/2026 10:45 | 42,25 € |
-| 24/11/2026 10:00 | 23/11/2026 10:00 | `SalidaAnteriorAEntradaException` |
-| `null` | cualquiera | `FechaNulaException` |
