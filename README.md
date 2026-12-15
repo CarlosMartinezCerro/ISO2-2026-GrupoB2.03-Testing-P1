@@ -5,8 +5,8 @@
 | Paso | Pareja | Tarea |
 |------|--------|-------|
 | Paso 1 – Implementa programa | **Pareja 1 (Carlos y Ana)** | Este código (rama `develop`) |
-| Paso 2 – Ejercicio teórico | Pareja 2 | Diseño de casos de prueba |
-| Paso 3 – Prácticas de laboratorio | Pareja 3 | Tests JUnit (rama `hotfix`), Surefire + JaCoCo |
+| Paso 2 – Ejercicio teórico | **Pareja 2 (Lucas y David)** | Diseño de casos de prueba |
+| Paso 3 – Prácticas de laboratorio | **Pareja 3 (Alejandro y Roberto)** | Tests JUnit (rama `hotfix`), Surefire + JaCoCo |
 
 ## Compilar y ejecutar
 
